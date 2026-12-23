@@ -1,0 +1,4 @@
+name: RyzeTab
+version: '1.0'
+main: de.ryze.RyzeTab
+api-version: '1.21'

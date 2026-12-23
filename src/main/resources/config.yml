@@ -1,0 +1,14 @@
+# Farben mit &, Platzhalter: %online% %ping%
+header:
+  - "&5&m                              "
+  - "&d&l✦ &5&lRyze SMP &d&l✦"
+  - "&7Online: &d%online%"
+  - " "
+footer:
+  - " "
+  - "&d&lSeason 1 &5&lout now!!!"
+  - "&7Discord: &ddiscord.gg/aPQtMHxr"
+  - " "
+  - "&7Ping: &d%ping%ms"
+  - "&5ryzesmp.mcwhost.de"
+  - "&5&m                              "
