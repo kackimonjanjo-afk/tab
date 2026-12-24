@@ -1,14 +1,23 @@
-# Farben mit &, Platzhalter: %online% %ping%
+# Farben: & oder &#RRGGBB. Platzhalter: %title% %online% %max% %ping% %rank%
+titel: "R Y Z E   S M P"
 header:
-  - "&5&m                              "
-  - "&d&l✦ &5&lRyze SMP &d&l✦"
-  - "&7Online: &d%online%"
+  - " "
+  - "&#7b2ff7&m          &#a855f7&m          &#d946ef&m          "
+  - " "
+  - "&#d946ef✦  %title%  &#d946ef✦"
+  - "&7&oSeason 1"
+  - " "
+  - "&7Online &8» &#d946ef%online%&8/&7%max%    &7Ping &8» &#d946ef%ping%ms"
   - " "
 footer:
   - " "
-  - "&d&lSeason 1 &5&lout now!!!"
-  - "&7Discord: &ddiscord.gg/aPQtMHxr"
+  - "&7Dein Rang &8» %rank%"
   - " "
-  - "&7Ping: &d%ping%ms"
-  - "&5ryzesmp.mcwhost.de"
-  - "&5&m                              "
+  - "&#d946ef&lSeason 1 out now!!!"
+  - "&7Discord &8» &#a855f7discord.gg/aPQtMHxr"
+  - "&7IP &8» &#a855f7ryzesmp.mcwhost.de"
+  - " "
+  - "&#d946ef&m          &#a855f7&m          &#7b2ff7&m          "
+# Name in der Liste. %prefix% kommt von LuckPerms
+name: "%prefix%&f%player%"
+ohne-rang: "&7Spieler"
